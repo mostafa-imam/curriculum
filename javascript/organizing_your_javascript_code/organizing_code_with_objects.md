@@ -1,6 +1,6 @@
 ### Introduction
 
-In our JavaScript fundamentals course, you should have learned the [basics of using objects](https://www.theodinproject.com/lessons/foundations-object-basics) to store and retrieve data. In this lesson, we'll start with a little refresher, then explore using objects in more detail. Folks on the Ruby track, you'll have a little more experience with some of these concepts already, but this lesson will still be good to go through as JavaScript is a little more flexible with its use of objects.
+In our JS fundamentals course, you should have learned the [basics of using objects](https://www.theodinproject.com/lessons/foundations-object-basics) to store and retrieve data. In this lesson, we'll start with a little refresher, then explore using objects in more detail. Folks on the Ruby track, you'll have a little more experience with some of these concepts already, but this lesson will still be good to go through as JS is a little more flexible with its use of objects.
 
 ### Lesson overview
 
@@ -12,7 +12,7 @@ This section contains a general overview of topics that you will learn in this l
 
 ### Refresher
 
-There are multiple ways to define objects in JavaScript, but in many cases **object literal** syntax is used as follows:
+There are multiple ways to define objects in JS, but in many cases **object literal** syntax is used as follows:
 
 ```javascript
 const myObject = {
@@ -48,7 +48,7 @@ console.log(myObject[variable]);
 
 ### Objects as a data structure
 
-You've already been introduced to the basic use of a JavaScript object - storing related information with key/value pairs. This is one of the simplest ways you can begin to organize your code! Take these examples from a 'tic tac toe' game - first without objects:
+You've already been introduced to the basic use of a JS object - storing related information with key/value pairs. This is one of the simplest ways you can begin to organize your code! Take these examples from a 'tic tac toe' game - first without objects:
 
 ```javascript
 // without objects
@@ -73,7 +73,7 @@ const playerTwo = {
 };
 ```
 
-At first glance, the first doesn't seem so bad... but the benefits of the second approach are huge! Since the values are assigned to keys in objects, instead of a bunch of long and isolated variable names, we can use briefer variable names that are arguably easier to read at a glance, where the object name helps give context. Normally, `name` and `marker` would not be reusable in the same scope, but via "namespacing", we can still use them as part of `playerOne.name` or `playerTwo.marker` etc. Folks on the Ruby track may be familiar with doing something similar via Ruby's modules; in JavaScript, it's very normal to use objects for this purpose.
+At first glance, the first doesn't seem so bad... but the benefits of the second approach are huge! Since the values are assigned to keys in objects, instead of a bunch of long and isolated variable names, we can use briefer variable names that are arguably easier to read at a glance, where the object name helps give context. Normally, `name` and `marker` would not be reusable in the same scope, but via "namespacing", we can still use them as part of `playerOne.name` or `playerTwo.marker` etc. Folks on the Ruby track may be familiar with doing something similar via Ruby's modules; in JS, it's very normal to use objects for this purpose.
 
 But naming isn't the only benefit. Grouping related data together into objects allows you to pass all the data around more easily. For example:
 
@@ -108,7 +108,7 @@ const car = {
 };
 ```
 
-You may want to have the ability to apply a discount to the car, or get a summary of all of the details in one go. For this, you may want to use methods. <span id="this-keyword"></span>The easiest way to get started creating methods to interact with your objects might be combining object literal syntax with JavaScript's `this` keyword. The `this` keyword is used to refer to the object a particular method is called from.
+You may want to have the ability to apply a discount to the car, or get a summary of all of the details in one go. For this, you may want to use methods. <span id="this-keyword"></span>The easiest way to get started creating methods to interact with your objects might be combining object literal syntax with JS's `this` keyword. The `this` keyword is used to refer to the object a particular method is called from.
 
 ```javascript
 const car = {
@@ -214,7 +214,7 @@ console.log(rps.computerScore); // 0
 
 Out in the wild, you may see code with object properties that start with `_` e.g. `_someProperty`. This is purely a developer convention that indicates the property is intended to be "private". A private property is one that's only meant for internal use and not meant to be read or called outside of the object itself (such as helper methods).
 
-JavaScript does not actually have the concept of real private properties for objects, at least not for object literals. Developers historically would add a leading `_` to indicate a property should be treated as if it was private, even if technically they'd still be accessible outside of the object internals ("public"). There are ways to implement actual privacy (which would actually prevent accessing something outside of the object itself) but they involve more advanced things and will be covered in later lessons.
+JS does not actually have the concept of real private properties for objects, at least not for object literals. Developers historically would add a leading `_` to indicate a property should be treated as if it was private, even if technically they'd still be accessible outside of the object internals ("public"). There are ways to implement actual privacy (which would actually prevent accessing something outside of the object itself) but they involve more advanced things and will be covered in later lessons.
 
 </div>
 
@@ -246,7 +246,7 @@ Again, objects can be used to represent almost anything you can think of. The li
 
 <div class="lesson-content__panel" markdown="1">
 
-No assignment for this particular lesson! While JavaScript is a very flexible language that involves concepts from many different programming paradigms, a lot of it is built around "Object-oriented programming" (OOP).
+No assignment for this particular lesson! While JS is a very flexible language that involves concepts from many different programming paradigms, a lot of it is built around "Object-oriented programming" (OOP).
 
 While this lesson has touched on the basic ideas behind why we might use objects in the first place, we will explore these concepts much more practically in the coming lessons via a multitude of techniques for creating and using objects.
 
